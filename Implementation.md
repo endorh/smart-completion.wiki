@@ -64,7 +64,7 @@ You may contribute words to this list with a [pull request](https://docs.github.
 The algorithm to split `flatcase` can also swallow some suffix characters after words, if not part of another word. By default, it will swallow the `s` character after a word, assuming it's a plural form. This is a pointless feature, and I may remove it at any time.
 
 ***
-The exact implementation of the word splitting algorithm can be found in the source for the [SmartCommandCompletion#split](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/SmartCommandCompletion.java#L57) method.
+The exact implementation of the word splitting algorithm can be found in the source for the [SmartCommandCompletion#split](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/SmartCommandCompletion.java#L57) and [SmartCommandCompletion#splitWord](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/SmartCommandCompletion.java#L96) methods.
 
 ## Suggestion Sorting
 Suggestions are sorted by the following criteria, in descending order of priority:
