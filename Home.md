@@ -1,4 +1,4 @@
-Welcome to the smart-completion wiki!
+Welcome to the Smart Completion Mod wiki!
 
 If you want to customize this mod with resource packs, you may be interested in the following pages:
 - [[Customizing the Style of Suggestions]]
