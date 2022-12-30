@@ -52,6 +52,8 @@ These word delimiters may be mixed in any way.
 
 In addition, if a suggestion cannot be split by any of the above methods, the mod will assume it's written in `flatcase` (like most Minecraft commands, e.g., `gamerule`). In this case, the mod will use a list of known words to attempt to split the flat case into fragments.
 
+***
+
 This list can be [[changed with a resource pack|Changing the List of Known Words used to Split Commands]], but by default contains all words used by Minecraft, Forge, Fabric and WorldEdit commands, as well as a few more.
 
 You may contribute words to this list with a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/about-collaborative-development-models) to the default [`command_splitting.json`](https://github.com/endorh/smart-completion/blob/main/common/src/main/resources/assets/smartcompletion/smart-completion/command_splitting.json) file.
