@@ -38,6 +38,9 @@ The dumb matching algorithm will only split your query in *parts*, not the sugge
 
 This lets you find text within suggestions that may not be at the start of a *part*/*word* of a suggestion.
 
+***
+The exact implementation for the matching method can be found in the source of the [MultiMatcher](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/MultiMatcher.java) class, and it's described by the tests of [SmartCommandCompletionTest](https://github.com/endorh/smart-completion/blob/main/common/src/test/java/endorh/smartcompletion/SmartCommandCompletionTest.java).
+
 ### Word Splitting
 Both matching algorithm described above are based in word splitting. This mod recognizes the following *types of parts/words*:
 - `space characters`
@@ -60,6 +63,9 @@ You may contribute words to this list with a [pull request](https://docs.github.
 
 The algorithm to split `flatcase` can also swallow some suffix characters after words, if not part of another word. By default, it will swallow the `s` character after a word, assuming it's a plural form. This is a pointless feature, and I may remove it at any time.
 
+***
+The exact implementation of the word splitting algorithm can be found in the source for the [SmartCommandCompletion#split](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/SmartCommandCompletion.java#L57) method.
+
 ## Suggestion Sorting
 Suggestions are sorted by the following criteria, in descending order of priority:
 - Smart matches > dumb matches > unexpected server suggestions (`[d]o(D)aylight[C]ycle > sen(dC)ommandFeedback`)
@@ -70,3 +76,5 @@ Suggestions are sorted by the following criteria, in descending order of priorit
 - earlier matched parts > later matched parts (`[g]ame[m]ode > default[g]ame[m]ode`)
 - shorter suggestions > longer suggestions (`[t]p > [t]ell`)
 - original order from the server
+
+The exact implementation of this sorting order can be found in the source for the [MultiMatch#compareTo](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/MultiMatch.java#L76) method.
