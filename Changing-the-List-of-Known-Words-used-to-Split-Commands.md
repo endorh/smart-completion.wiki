@@ -4,7 +4,7 @@ This file must be located within a `smart-completion` folder inside your resourc
 - [Example](#example)
 
 ## File structure
-The structure of this file consists of 2 JSON lists:
+The structure of this file consists of 2 arrays:
 - `words` a list of words to find in commands (longer words are always preferred)
 - `suffixes` a list of suffixes to merge into found words if gaps are left between them (it's just a dumb feature, you may ignore this)
 
