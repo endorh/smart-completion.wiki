@@ -29,7 +29,7 @@ Each style object uses the same syntax of Minecraft's [raw JSON text format](htt
 ## Example
 ```json
 {
-  "replace": true,
+  "replace": false,
   "suggestion": {
   },
   "match": {
