@@ -77,4 +77,4 @@ Suggestions are sorted by the following criteria, in descending order of priorit
 - shorter suggestions > longer suggestions (`[t]p > [t]ell`)
 - original order from the server
 
-The exact implementation of this sorting order can be found in the source for the [MultiMatch#compareTo](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/MultiMatch.java#L76) method.
+The exact implementation of this sorting order can be found in the source for the [MultiMatch#compareTo](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/MultiMatch.java#L76) and [SmartCommandCompletion#sort](https://github.com/endorh/smart-completion/blob/main/common/src/main/java/endorh/smartcompletion/SmartCommandCompletion.java#L74) methods.
