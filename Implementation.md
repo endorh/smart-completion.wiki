@@ -16,7 +16,7 @@ Once both lists of suggestions have been received, the mod uses its own algorith
 If the server replies with suggestions for the informed request that were not matched by the matching algorithm on the blind list, they will also be suggested after any other matched suggestion, highlighted with a different color (dark aqua by default).
 
 ***
-Note that, while, in general, suggestion requests are sent to the server, most of the suggestions are *cached* with Mojang's brigadier command library the moment you join the server, so for most command arguments there aren't any actual requests sent to the server, as the suggestions are already known by the client.
+Note that, while, in general, suggestion requests are sent to the server, most of the suggestions are *cached* by Minecraft with Mojang's brigadier command library the moment you join the server, so for most command arguments there aren't any actual requests sent to the server, as the suggestions are already known by the client.
 
 ## Suggestion Filtering
 Suggestions are matched to your partially typed arguments using two different approaches:
