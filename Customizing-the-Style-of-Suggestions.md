@@ -29,7 +29,7 @@ Unknown entries are tolerated and ignored for backwards compatibility.
 
 ---
 ### Style Entries
-Style entries use the same syntax as Minecraft's [raw JSON text format](https://minecraft.fandom.com/wiki/Raw_JSON_text_format#Java_Edition), that is, it may contain the following properties:
+Style entries use the same syntax as Minecraft's [raw JSON text format](https://minecraft.wiki/w/Raw_JSON_text_format#Java_Edition), that is, it may contain the following properties:
 - `color`, one of the following:
   - A named color (`black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`)
   - A custom color in RGB hexadecimal format (`#RRGGBB`) (does not support alpha channel (`#AARRGGBB`) nor the shorthand `#RGB` format)
@@ -40,7 +40,7 @@ Style entries use the same syntax as Minecraft's [raw JSON text format](https://
 - `obfuscated` (`true`/`false`)
 
 ### Color entries
-Color entries use the same syntax as the `color` property of a style entry (as specified by Minecraft's [raw JSON text format](https://minecraft.fandom.com/wiki/Raw_JSON_text_format#Java_Edition)), optionally supporting an alpha channel.
+Color entries use the same syntax as the `color` property of a style entry (as specified by Minecraft's [raw JSON text format](https://minecraft.wiki/w/Raw_JSON_text_format#Java_Edition)), optionally supporting an alpha channel.
 That is, a color entry must be:
 - A named color (`black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, 
 `light_purple`, `yellow`, `white`)
