@@ -1,3 +1,4 @@
+**[[Home]]**
 - Smart Completion
   - **[[Implementation]]**
 
