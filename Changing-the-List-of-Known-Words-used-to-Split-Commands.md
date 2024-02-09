@@ -1,4 +1,4 @@
-This mod uses a list of known words to split commands spelled in `flatcase`, found at the [`command_splitting.json`](https://github.com/endorh/smart-completion/blob/main/common/src/main/resources/assets/smartcompletion/smart-completion/command_splitting.json) file.
+This mod uses a list of known words to split commands spelled in `flatcase`, found at the [`command_splitting.json`](https://github.com/endorh/smart-completion/blob/1.20+/common/src/main/resources/assets/smartcompletion/smart-completion/command_splitting.json) file.
 This file must be located within a `smart-completion` folder inside your resource pack.
 - [File structure](#file-structure)
 - [Example](#example)
@@ -21,3 +21,4 @@ than add to them.
   ]
 }
 ```
+You can also see how the default [`command_splitting.json`](https://github.com/endorh/smart-completion/blob/1.20+/common/src/main/resources/assets/smartcompletion/smart-completion/command_splitting.json) file looks like.
