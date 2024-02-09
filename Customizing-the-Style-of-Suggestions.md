@@ -1,4 +1,4 @@
-The style of suggestions is configured by the [`completion_style.json`](https://github.com/endorh/smart-completion/blob/1.20+/common/src/main/resources/assets/smartcompletion/smart-completion/completion_style.json) file.
+The style of suggestions is configured by the [`completion_style.json`](https://github.com/endorh/smart-completion/blob/1.20+/common/src/1.20+/resources/assets/smartcompletion/smart-completion/completion_style.json) file.
 This file must be located within a `smart-completion` folder inside your resource pack.
 - [File structure](#file-structure)
 - [Style entries](#style-entries)
