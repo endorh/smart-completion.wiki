@@ -11,6 +11,8 @@ This mod is client only, but supports custom commands, defined by other mods, da
 Each time you want to get suggestions for a command argument, this mod sends two requests for completions to the server, one with the partially typed argument (informed) and one without (blind).
 It then works under the assumption that the server will reply with all possible suggestions to the blind request.
 
+![Diagram of the steps involved in matching the suggestions](https://github.com/endorh/smart-completion/raw/docs/images/matching-steps.png)
+
 Once both lists of suggestions have been received, the mod uses its own algorithm to filter and sort the suggestions from the blind query, by matching your partially typed argument against the initials of the words in each suggestion.
 
 If the server replies with suggestions for the informed request that were not matched by the matching algorithm on the blind list, they will also be suggested after any other matched suggestion, highlighted with a different color (dark aqua by default).
