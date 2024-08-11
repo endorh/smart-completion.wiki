@@ -29,9 +29,9 @@ Style entries:
 - `selected` the style applied to the selected suggestion (default: `#FFFF00` (yellow)) (since 1.1.0)
 
 Color entries:
-- `background` the color for the background behind suggestions (default: `#BD000000`) (since v1.1.0)
-- `background_selected` the color for the background of the selected suggestion (default: `#BD242424`) (since v1.1.0)
-- `ellipsis` the color for the dots atop/below the suggestion list when scrolling is possible (default: `#80FFFFFF`) (since v2)
+- `background_color` the color for the background behind suggestions (default: `#BD000000`) (since v1.1.0)
+- `background_selected_color` the color for the background of the selected suggestion (default: `#BD242424`) (since v1.1.0)
+- `ellipsis_color` the color for the dots atop/below the suggestion list when scrolling is possible (default: `#80FFFFFF`) (since v2)
 
 Additionally, a `replace` boolean key may be defined if you wish to replace all styles defined by resource packs with lower priority, rather
 than merge the styles.
