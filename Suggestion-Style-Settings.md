@@ -62,7 +62,7 @@ Color for the background of the selected suggestion.
 Color for the ellipsis dots above/below the suggestions list when scrolling is possible.
 
 # Example
-The following is an example of the JSON format of the `smart-completion/settings.json` file, as can be found in the included
+The following is an example of the JSON format of the `smart-completion/style.json` file, as can be found in the included
 [default file](https://github.com/endorh/smart-completion/tree/v2/common/src/main/resources/assets/smartcompletion/smart-completion/style.json).
 
 <details>
