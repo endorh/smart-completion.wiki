@@ -3,7 +3,7 @@
 > some of these settings won't be available, and you may need to edit them by creating a resource pack.
 > Additionally, the names of these settings files changed on version 2. For more information regarding older versions, see [[Smart Completion Settings (v1)]]
 
-These settings define how suggestions are displayed, as long as the [[`enable_suggestion_highlighting`|Settings#enable_suggestion_highlighting]] option is set to `true`.
+These settings define how suggestions are displayed, as long as the [[ enable_suggestion_highlighting | Settings#enable_suggestion_highlighting]] option is set to `true`.
 
 > [!TIP]
 > Resource packs may define these options under a `smart-completion/style.json` file.
