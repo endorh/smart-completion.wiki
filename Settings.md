@@ -61,6 +61,11 @@ Include suggestions whose initials match the letters of your query.
 
 Include suggestions that contain your query anywhere.
 
+## `minimum_weak_match_length`
+> Type: `int` Default: `2` Depends on: `include_weak_matches`
+
+Minimum length for queries to report back weak matches.
+
 ## `include_unexpected_suggestions`
 > Type: `boolean` Default: `true`
 
@@ -69,11 +74,6 @@ Include unexpected suggestions from the server that were not known at the point 
 > [!TIP]
 > These include the `[` or `{` characters in `entity selectors` or `item stack` arguments that the server suggests after you've typed
 > a correct base selector/id.
-
-## `minimum_weak_match_length`
-> Type: `int` Default: `2`
-
-Minimum length for queries to report back weak matches.
 
 # Example
 The following is an example of the JSON format of the `smart-completion/settings.json` file, as can be found in the included
@@ -87,18 +87,16 @@ The following is an example of the JSON format of the `smart-completion/settings
   "replace": false,
   "enabled": true,
 
-  "enable_completion_keys": true,
-  "enable_completion_with_enter": true,
-  "enforce_show_suggestions_on_slash": false,
-  "enable_suggestion_highlighting": true,
+    "enable_completion_keys": true,
+      "enable_completion_with_enter": true,
+      "enforce_show_suggestions_on_slash": false,
+    "enable_suggestion_highlighting": true,
+      "invert_suggestion_order": true,
 
-  "invert_suggestion_order": true,
-
-  "include_smart_matches": true,
-  "include_weak_matches": true,
-  "include_unexpected_suggestions": true,
-
-  "minimum_weak_match_length": 2
+    "include_smart_matches": true,
+    "include_weak_matches": true,
+      "minimum_weak_match_length": 2
+    "include_unexpected_suggestions": true,
 }
 ```
 </details>
