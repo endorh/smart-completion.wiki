@@ -13,7 +13,7 @@ These settings are related to the different cache features of Smart Completion.
 > User config for these settings is managed by the `/smartcompletion cache` command under the `config/smart-completion/cache.json` file.
 
 ## File structure
-This file supports 7 [boolean entries](https://minecraft.wiki/w/Argument_types#brigadier:bool) and 3 [integer entries](https://minecraft.wiki/w/Argument_types#brigadier:integer).
+This file supports 6 [boolean entries](https://minecraft.wiki/w/Argument_types#brigadier:bool) and 3 [integer entries](https://minecraft.wiki/w/Argument_types#brigadier:integer).
 
 Boolean entries:
 - `enable_query_cache` Enable query cache, according to the rest of the options (default: `true`)
