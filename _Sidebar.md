@@ -8,8 +8,11 @@
 - Miscellaneous
   - **[[Implementation]]**
 
-- Older versions
-  - v1
-    - **[[Smart Completion Settings (v1)]]**
-      - **[[Suggestion Style Settings (v1)]]**
-      - **[[Flatcase Splitting Settings (v1)]]**
+<details>
+<summary>Older Versions</summary>
+
+- v1
+  - **[[Smart Completion Settings (v1)]]**
+    - **[[Suggestion Style Settings (v1)]]**
+    - **[[Flatcase Splitting Settings (v1)]]**
+</details>
