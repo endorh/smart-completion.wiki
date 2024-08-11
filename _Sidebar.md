@@ -1,7 +1,15 @@
 **[[Home]]**
-- Smart Completion
+- **[[Smart Completion Settings]]**
+  - **[[Basic settings|Settings]]**
+  - **[[Suggestion Style Settings]]**
+  - **[[Flatcase Splitting Settings]]**
+  - **[[Cache Settings]]**
+
+- Miscellaneous
   - **[[Implementation]]**
 
-- Resource Pack features
-  - **[[Customizing the Style of Suggestions]]**
-  - **[[Changing the List of Known Words used to Split Commands]]**
+- Older versions
+- v1
+  - **[[Smart Completion Settings (v1)]]**
+    - **[[Suggestion Style Settings (v1)]]**
+    - **[[Flatcase Splitting Settings (v1)]]**
