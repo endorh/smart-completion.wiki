@@ -6,6 +6,8 @@ There are four main config categories:
 - [[Flatcase Splitting Settings]]
 - [[Cache Settings]]
 
+---
+
 > [!IMPORTANT]
 > If you're using a Smart Completion `v1.x` some of these settings won't be available.
 > Furthermore, the names of settings/settings files were slightly different.
