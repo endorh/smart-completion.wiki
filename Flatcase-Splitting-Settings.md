@@ -1,7 +1,12 @@
 > [!IMPORTANT]
-> If you're using a Minecraft version lower than 1.20.3, or an older version of Smart Completion,
-> some of these settings won't be available, and you may need to edit them by creating a resource pack.
-> Additionally, the names of these settings files changed on version 2. For more information regarding older versions, see [[Smart Completion Settings (v1)]]
+> If you're using a Smart Completion `v1.x` some of these settings won't be available.
+> Furthermore, the names of these settings/files were slightly different.
+> 
+> You may want to read [[Flatcase Splitting Settings (v1)]] instead.
+
+> [!NOTE]
+> If you're playing on a Minecraft version prior to `1.20.3`, you may need to edit these options by creating a resource pack,
+> as the `/smartcompletion` command is not supported in earlier versions.
 
 These settings define how flatcase commands are split into words for matching.
 - [File structure](#file-structure)
@@ -20,6 +25,9 @@ The structure of this file consists of 2 set entries:
 
 Additionally, a `replace` boolean key may be defined, if you wish to replace the lists defined by resource packs with lower priority, rather
 than add to them.
+
+> [!NOTE]
+> Unknown entries are tolerated and ignored for forwards compatibility.
 
 ---
 ### Set Entries
