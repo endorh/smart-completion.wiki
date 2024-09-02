@@ -13,23 +13,29 @@ This file must be located within a `smart-completion` folder inside your resourc
 This file supports 7 [style entries](#style-entries) and 2 [color entries](#color-entries).
 
 Style entries:
-- `suggestion` the default style for suggestions (default: `gray`)
-- `match` the style for matches of words initials within suggestions (default: `blue`)
-- `dumb_match` the style for fallback matches of your query within suggestions (default: `dark_aqua`)
-- `prefix` the style for resource location namespaces (such as `minecraft:`) (default: `dark_gray`)
-  (resource location namespaces are only recognized if at the start of a suggestion)
-- `repeat` the style for a potential alternate match of a word initial (default: `dark_aqua`)
-- `unexpected` the style for unexpected suggestions from the server (affects the entire suggestion) (default: `dark_aqua`)
-- `selected` the style applied to the selected suggestion (default: `#FFFF00` (yellow)) (since 1.1.0)
+- `suggestion` the default style for suggestions (default:&nbsp;`gray`)
+- `match` the style for matches of words initials within suggestions (default:&nbsp;`blue`)
+- `dumb_match` the style for fallback matches of your query within suggestions (default:&nbsp;`dark_aqua`)
+- `prefix` the style for resource location namespaces (such as `minecraft:`) (default:&nbsp;`dark_gray`)
+
+> [!NOTE]
+> Resource location namespaces are only recognized if at the start of a suggestion.
+
+- `repeat` the style for a potential alternate match of a word initial (default:&nbsp;`dark_aqua`)
+- `unexpected` the style for unexpected suggestions from the server (affects the entire suggestion) (default:&nbsp;`dark_aqua`)
+- `selected` the style applied to the selected suggestion (default:&nbsp;`#FFFF00`&nbsp;(yellow)) (since&nbsp;`v1.1.0`)
 
 Color entries:
-- `background` the color for the background behind suggestions (default: `#BD000000`) (since 1.1.0)
-- `background_selected` the color for the background of the selected suggestion (default: `#BD242424`) (since 1.1.0)
+- `background` the color for the background behind suggestions (default:&nbsp;`#BD000000`) (since&nbsp;`v1.1.0`)
+- `background_selected` the color for the background of the selected suggestion (default:&nbsp;`#BD242424`) (since&nbsp;`v1.1.0`)
+
+---
 
 Additionally, a `replace` boolean key may be defined, if you wish to replace all styles defined by resource packs with lower priority, rather
 than merge the styles.
 
-Unknown entries are tolerated and ignored for backwards compatibility.
+> [!NOTE]
+> Unknown entries are tolerated and ignored for forwards compatibility.
 
 ---
 ### Style Entries
