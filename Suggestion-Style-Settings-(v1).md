@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> You're reading documentation for the v1 of the Smart Completion mod.
+> You're reading documentation for `v1` of the Smart Completion mod.
 > To read about the suggestion style settings for the latest version of this mod, go [[here|Suggestion Style Settings]].
 
 The style of suggestions is configured by the [`completion_style.json`](https://github.com/endorh/smart-completion/blob/1.20+/common/src/main/resources/assets/smartcompletion/smart-completion/completion_style.json) file.
