@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> You're reading documentation for the v1 of the Smart Completion mod.
+> You're reading documentation for `v1` of the Smart Completion mod.
 > To read about the flatcase splitting settings for the latest version of this mod, go [[here|Flatcase Splitting Settings]].
 
 This mod uses a list of known words to split commands spelled in `flatcase`, found at the [`command_splitting.json`](https://github.com/endorh/smart-completion/blob/1.20+/common/src/main/resources/assets/smartcompletion/smart-completion/command_splitting.json) file.
