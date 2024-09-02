@@ -1,6 +1,6 @@
 > [!IMPORTANT]
 > If you're using `v1.x` of Smart Completion some of these settings won't be available.
-> Furthermore, the names of these settings/files were slightly different.
+> Furthermore, the names of some settings were slightly different.
 > 
 > You may want to read [[Smart Completion Settings (v1)]] instead.
 
