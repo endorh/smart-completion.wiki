@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> If you're using a Smart Completion `v1.x` some of these settings won't be available.
+> If you're using `v1.x` of Smart Completion some of these settings won't be available.
 > Furthermore, the names of these settings/files were slightly different.
 > 
 > You may want to read [[Suggestion Style Settings (v1)]] instead.
