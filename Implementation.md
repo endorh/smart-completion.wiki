@@ -9,7 +9,7 @@ This mod purely client-side, but supports custom commands, defined by other mods
 To provide better completions for a command node we send two/three requests
 asking for suggestions to the server:
 - The one Vanilla would usually send, `informed`
-- One without the last partially typed argument, `arg-blind`
+- One without the last partially typed argument, `arg blind`
 - Optionally, one without the last partially typed word if the last argument
   node consists of several words (e.g., some World Edit commands), `word blind`
 
@@ -17,10 +17,10 @@ We then rely on the server replying with all unfiltered relevant
 suggestions to the blind requests.
 
 > [!NOTE]
-> Suggestions for most normal commands are known since the moment your client logs in a server and do not actually require a network request, this is only the case for some custom commands. This mod doesn't change any of that logic, it simply asks Minecraft to get the suggestions how it normally would, but twice. However, that's a little more complex to explain than simply saying it sends two requests for suggestions, which also expresses the fact that the mod will work with any kind of custom server commands.
+> Suggestions for most normal commands are known since the moment your client logs in a server and do not actually require a network request, this is only the case for some custom commands. This mod doesn't change any of that logic, it simply asks Minecraft to get the suggestions how it normally would, but twice/thrice.
 
 Once the lists of suggestions arrive, in whichever order, they're combined,
-filtered and sorted them, according to the strategies described below,
+filtered and sorted, according to the strategies described below,
 and, once sorted, we update the displayed suggestions.
 
 In addition, since, while typing a single command, it is unlikely that
